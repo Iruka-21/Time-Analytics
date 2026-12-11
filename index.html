@@ -122,7 +122,7 @@
     }});
   }
   // Set this value before deployment. It is a public OAuth client ID, not a client secret.
-  window.TIME_ANALYTICS_GOOGLE_CLIENT_ID = "YOUR_GOOGLE_OAUTH_CLIENT_ID.apps.googleusercontent.com";
+  window.TIME_ANALYTICS_GOOGLE_CLIENT_ID = "809814135489-4qr0vo8ou1b9vhefa5hs7l22a0mjf1sq.apps.googleusercontent.com";
   $("connectBtn").addEventListener("click",()=>{if(!tokenClient){setStatus("OAuth設定を確認してください","error");return;}tokenClient.requestAccessToken({prompt:"consent"});});
   $("disconnectBtn").addEventListener("click",()=>{
     if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});
